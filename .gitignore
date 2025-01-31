@@ -22,7 +22,6 @@
 .DS_Store
 *.pem
 .idea/
-.vscode/
 *.swp
 *.swo
 
@@ -33,11 +32,7 @@ yarn-error.log*
 .pnpm-debug.log*
 
 # local env files
-.env
 .env*.local
-.env.development
-.env.test
-.env.production
 
 # vercel
 .vercel
@@ -68,3 +63,4 @@ Thumbs.db
 *.bak
 *.backup
 *~
+config.bat
